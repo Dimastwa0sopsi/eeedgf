@@ -13,7 +13,7 @@ const { Vec3 } = require('vec3');
 const BOT_NAME = 'Valera_AI';
 const SERVER_HOST = 'KittyKittys-tLMw.aternos.me';
 const SERVER_PORT = 25565; // ПРОВЕРЬ ПОРТ НА ATERNOS!
-const GROQ_API_KEY = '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';
+const GROQ_API_KEY = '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';
 
 const bot = mineflayer.createBot({
     host: SERVER_HOST,
